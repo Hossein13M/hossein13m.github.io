@@ -40,7 +40,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem 1rem;
-  padding-block: 0.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 1.5rem;
 
   @variant sm {
     padding-block: 0.875rem;

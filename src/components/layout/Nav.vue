@@ -43,7 +43,7 @@ const route = useRoute();
 .nav-link {
   display: inline-flex;
   align-items: center;
-  font-size: 0.875rem;
+  font-size: calc(0.875rem + 2px);
   color: var(--color-fg);
   opacity: 0.6;
   cursor: pointer;
