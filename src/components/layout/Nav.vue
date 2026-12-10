@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { mainNav, socialNav } from '@/data/navigation';
-import { socialIconUrl } from '@/utils/socialIcon';
+import { mainNav } from '@/data/navigation';
 
 const route = useRoute();
 </script>
@@ -20,26 +19,6 @@ const route = useRoute();
       >
         <span>{{ item.title }}</span>
       </NuxtLink>
-
-      <a
-        v-for="item in socialNav"
-        :key="item.url"
-        :href="item.url"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="nav-link nav-link-icon-only"
-        :title="item.title"
-        :aria-label="item.title"
-      >
-        <img
-          :src="socialIconUrl(item.icon)"
-          alt=""
-          width="18"
-          height="18"
-          class="nav-icon"
-          aria-hidden="true"
-        />
-      </a>
     </div>
   </nav>
 </template>
@@ -82,26 +61,7 @@ const route = useRoute();
   outline-offset: 3px;
 }
 
-.nav-link:hover .nav-icon,
-.nav-link.is-active .nav-icon,
-.nav-link:focus-visible .nav-icon {
-  opacity: 1;
-}
-
 .nav-link.is-active {
   font-weight: 500;
-}
-
-.nav-link-icon-only {
-  padding: 0.15rem;
-}
-
-.nav-icon {
-  display: block;
-  width: 1.125rem;
-  height: 1.125rem;
-  flex-shrink: 0;
-  opacity: 0.6;
-  transition: opacity 0.2s ease;
 }
 </style>
