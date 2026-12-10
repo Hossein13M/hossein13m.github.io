@@ -34,7 +34,7 @@ Docker, Kubernetes, system design, AWS, Azure, Linux, CI/CD, Helm, Terraform, Ka
 
 ## Writing
 
-Articles cover observability, Vue reactivity and script setup, design principles, code smells, coupling, JavaScript garbage collection and Proxy, Angular i18n, interceptors, and reactive forms, API-first design, Next.js themes, and Git hooks with Husky. Podcast: guest on Adventures in Angular, "Template Driven VS Reactive Forms" (Top End Devs).
+Articles cover observability, Vue reactivity and script setup, design principles, code smells, coupling, JavaScript garbage collection and Proxy, Angular i18n, interceptors, and reactive forms, API first design, Next.js themes, and Git hooks with Husky. Podcast: guest on Adventures in Angular, "Template Driven VS Reactive Forms" (Top End Devs).
 
 ## Profiles
 
