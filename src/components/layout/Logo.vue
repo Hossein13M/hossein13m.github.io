@@ -17,7 +17,7 @@ import { site } from '@/data/site';
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
-  font-size: 0.875rem;
+  font-size: calc(0.875rem + 2px);
   font-weight: 500;
   line-height: 1;
   color: var(--color-fg);

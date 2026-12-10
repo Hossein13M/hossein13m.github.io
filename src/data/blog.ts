@@ -14,7 +14,7 @@ export const publications: Publication[] = [
       'A simple guide to understanding logs, metrics, and traces, and how Eurowings Digital implements observability.',
   },
   {
-    title: 'Vue Reactivity In-Depth',
+    title: 'Vue Reactivity In Depth',
     url: 'https://medium.com/itnext/vue-reactivity-in-depth-720b466a36a',
     image: publicationCover('vue-reactivity.webp'),
     summary:
@@ -105,7 +105,7 @@ export const publications: Publication[] = [
       'What it means to truly be a responsible person, built on knowledge and will, and how to accept the results of your choices.',
   },
   {
-    title: 'API-First Approach Complete Guide',
+    title: 'API First Approach Complete Guide',
     url: 'https://itnext.io/a-complete-guide-to-the-api-first-approach-ecd796dd0f10',
     image: publicationCover('api-first.webp'),
     summary:
@@ -155,7 +155,7 @@ export const podcasts: Podcast[] = [
     image: socialImage('adventure-in-angular.webp'),
     url: 'https://topenddevs.com/podcasts/adventures-in-angular/template-driven-approach-vs-reactive-form-approach-with-hossein-mousavi-aia-346',
     description:
-      'Hossein Mousavi on Adventures in Angular, comparing template-driven and reactive forms.',
+      'Hossein Mousavi on Adventures in Angular, comparing template driven and reactive forms.',
     links: [
       {
         name: 'Spotify',

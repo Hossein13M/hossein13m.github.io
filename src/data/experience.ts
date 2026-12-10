@@ -146,7 +146,7 @@ const roles: Role[] = [
     endDate: 'January 2025',
     title: 'Senior Software Engineer',
     summary:
-      'I worked on strengthening checkout and payment flows with PCI tokenization and spent time raising code quality through reviews and frontend best-practice sessions. I documented infrastructure and architecture so new engineers could onboard more easily, and wrote about observability in production systems.',
+      'I worked on strengthening checkout and payment flows with PCI tokenization and spent time raising code quality through reviews and frontend best practice sessions. I documented infrastructure and architecture so new engineers could onboard more easily, and wrote about observability in production systems.',
     skills: [
       'JavaScript',
       'TypeScript',
@@ -214,7 +214,7 @@ const roles: Role[] = [
     endDate: 'December 2020',
     title: 'Front End Team Lead',
     summary:
-      'I led a small frontend team through a full website rewrite and the rollout of a design system that made new features easier and faster to build. I stayed hands-on in the codebase with regular code reviews and helped the team keep a consistent, high standard of quality.',
+      'I led a small frontend team through a full website rewrite and the rollout of a design system that made new features easier and faster to build. I stayed hands on in the codebase with regular code reviews and helped the team keep a consistent, high standard of quality.',
     skills: [
       'JavaScript',
       'TypeScript',
