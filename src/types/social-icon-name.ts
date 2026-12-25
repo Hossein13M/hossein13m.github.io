@@ -3,10 +3,10 @@ export type SocialIconName =
   | 'Apple Podcast'
   | 'GitHub'
   | 'Gmail'
-  | 'Google Podcast'
   | 'LinkedIn'
   | 'Medium'
   | 'MentorCruise'
   | 'Spotify'
   | 'Stack Overflow'
-  | 'Telegram';
+  | 'Telegram'
+  | 'YouTube';
