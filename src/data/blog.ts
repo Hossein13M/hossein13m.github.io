@@ -168,14 +168,14 @@ export const podcasts: Podcast[] = [
         url: 'https://podcasts.apple.com/ph/podcast/template-driven-approach-vs-reactive-form-approach/id1238024888?i=1000559786754',
       },
       {
-        name: 'Google Podcast',
-        icon: socialIconUrl('Google Podcast'),
-        url: 'https://podcasts.google.com/feed/aHR0cHM6Ly9hZHZlbnR1cmVzaW5hbmd1bGFyLmNvbS9yc3M/episode/MGM3ZGNlOTktYWU0ZC00M2ZlLTg4YzAtYTE3NWQyZGU2ZmU5',
+        name: 'YouTube',
+        icon: socialIconUrl('YouTube'),
+        url: 'https://www.youtube.com/playlist?list=PLJesql-aSfX6PKiA6XAjzbUCWiYCUkU2q',
       },
       {
         name: 'Amazon Music',
         icon: socialIconUrl('Amazon Music'),
-        url: 'https://www.amazon.com/Adventures-in-Angular/dp/B08JJS6SNP',
+        url: 'https://music.amazon.com/podcasts/5e3870f3-85d7-4546-84d0-f91e969b7035/episodes/1bac9c0a-06e0-4750-8520-6983581ddf6e/adventures-in-angular-template-driven-approach-vs-reactive-form-approach-with-hossein-mousavi---aia-346',
       },
     ],
   },
