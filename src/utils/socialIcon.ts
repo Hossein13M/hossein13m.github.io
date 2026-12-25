@@ -6,13 +6,13 @@ const SOCIAL_ICON_FILES: Record<SocialIconName, string> = {
   'Apple Podcast': 'apple-podcast.svg',
   GitHub: 'github.svg',
   Gmail: 'gmail.svg',
-  'Google Podcast': 'google-podcast.svg',
   LinkedIn: 'linkedin.svg',
   Medium: 'medium.svg',
   MentorCruise: 'mentorcruise.svg',
   Spotify: 'spotify.svg',
   'Stack Overflow': 'stackoverflow.svg',
   Telegram: 'telegram.svg',
+  YouTube: 'youtube.svg',
 };
 
 export function socialIconUrl(name: SocialIconName): string {
